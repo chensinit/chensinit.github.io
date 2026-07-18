@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chensinit Studio</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Chensinit 스튜디오의 공식 포트폴리오 사이트입니다.">
+    <meta name="keywords" content="Chensinit, 모바일게임, 인디게임, 구글플레이">
+    <meta name="author" content="Chensinit">
+    
+    <!-- Open Graph (Facebook/Kakao/etc) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Chensinit Studio">
+    <meta property="og:description" content="독창적인 게임과 실용적인 도구를 만드는 Chensinit 스튜디오의 쇼케이스입니다.">
+    <meta property="og:image" content="app_info/company/icon.jpg">
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom StyleSheet -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Neon Glow Background Elements -->
+    <div class="glow-bg-1" aria-hidden="true"></div>
+    <div class="glow-bg-2" aria-hidden="true"></div>
+
+    <header class="app-header">
+        <div class="header-container">
+            <a href="#" class="logo" id="header-logo-link">
+                <span class="logo-accent">Chensinit</span> Studio
+            </a>
+            <nav class="nav-links">
+                <a href="#projects" class="nav-link" data-i18n="navProjects">Apps & Games</a>
+                <a href="#about" class="nav-link" data-i18n="navAbout">About</a>
+            </nav>
+            <div class="lang-switcher" role="group" aria-label="Language switcher">
+                <button type="button" class="lang-btn active" data-lang="ko">KO</button>
+                <button type="button" class="lang-btn" data-lang="en">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero-section">
+            <div class="hero-content">
+                <span class="hero-badge" data-i18n="heroBadge">Independent Developer</span>
+                <h1 class="hero-title">
+                    <span data-i18n="heroTitleLine1">We Create</span> <br>
+                    <span class="gradient-text" data-i18n="heroTitleLine2">Immersive Games</span> <br>
+                    <span data-i18n="heroTitleLine3">& Useful Tools</span>
+                </h1>
+                <p class="hero-subtitle" data-i18n="heroSubtitle"></p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary" id="btn-explore-apps">
+                        <i class="fa-solid fa-gamepad"></i> <span data-i18n="heroPrimaryCta">출시작 둘러보기</span>
+                    </a>
+                    <a href="#about" class="btn btn-secondary" id="btn-contact-me">
+                        <i class="fa-solid fa-circle-info"></i> <span data-i18n="heroSecondaryCta">프로필 보기</span>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Quick Feature Highlight -->
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-num">5+</div>
+                    <div class="stat-label" data-i18n="statReleasedApps">Released Apps</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">Google Play</div>
+                    <div class="stat-label" data-i18n="statStoreAvailability">Store Availability</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num" data-i18n="statGlobalValue">Global</div>
+                    <div class="stat-label" data-i18n="statMultilanguage">Multi-language Support</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Showcase Section -->
+        <section class="projects" id="projects">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="projectsTitle">Showcase Projects</h2>
+                <p class="section-subtitle" data-i18n="projectsSubtitle"></p>
+            </div>
+            
+            <div class="projects-grid" id="apps-grid"></div>
+        </section>
+
+        <!-- About / Profile Section -->
+        <section class="about" id="about">
+            <div class="about-container">
+                <div class="about-visual">
+                    <div class="developer-profile-wrapper">
+                        <!-- We can generate a dynamic premium visual for the profile background -->
+                        <div class="profile-glow"></div>
+                        <img src="app_info/company/icon.jpg" alt="Chensinit Logo" class="profile-avatar">
+                    </div>
+                </div>
+                <div class="about-info">
+                    <h2 class="about-title" data-i18n="aboutTitle">About Developer</h2>
+                    <p class="about-text" data-i18n="aboutText1"></p>
+                    <p class="about-text" data-i18n="aboutText2"></p>
+                    
+                    <div class="contact-links">
+                        <a href="https://github.com/chensinit" target="_blank" rel="noopener noreferrer" class="contact-item" id="github-link">
+                            <i class="fa-brands fa-github"></i> <span data-i18n="contactGithub">GitHub Profile</span>
+                        </a>
+                        <a href="mailto:chensinit@gmail.com" class="contact-item" id="email-link">
+                            <i class="fa-solid fa-envelope"></i> <span data-i18n="contactEmail">Email Contact</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Slide-over Drawer for App Details -->
+    <div class="drawer-overlay" id="drawer-overlay" aria-hidden="true"></div>
+    <aside class="app-drawer" id="app-drawer" aria-modal="true" role="dialog" aria-labelledby="drawer-app-title">
+        <button class="drawer-close-btn" id="drawer-close" aria-label="상세 보기 닫기">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        
+        <div class="drawer-banner-container">
+            <img src="" alt="App Banner" class="drawer-banner-img" id="drawer-banner">
+            <div class="drawer-banner-overlay"></div>
+        </div>
+
+        <div class="drawer-body">
+            <div class="drawer-header">
+                <img src="" alt="App Icon" class="drawer-icon-img" id="drawer-icon">
+                <div class="drawer-header-meta">
+                    <div class="drawer-tags" id="drawer-tags">
+                        <!-- Dynamic Tags -->
+                    </div>
+                    <h3 class="drawer-title" id="drawer-app-title">App Name</h3>
+                    <p class="drawer-subtitle" id="drawer-app-subtitle">App Subtitle</p>
+                </div>
+            </div>
+
+            <div class="drawer-section">
+                <h4 class="drawer-section-title" data-i18n="drawerDescriptionTitle">App Description</h4>
+                <p class="drawer-desc" id="drawer-desc"></p>
+            </div>
+
+            <!-- Screenshots Carousel -->
+            <div class="drawer-section">
+                <h4 class="drawer-section-title" data-i18n="drawerScreenshotsTitle">Screenshots</h4>
+                <div class="carousel-container">
+                    <button class="carousel-btn prev" id="carousel-prev" aria-label="Previous screenshot"><i class="fa-solid fa-chevron-left"></i></button>
+                    <div class="carousel-track-wrapper" id="carousel-track-wrapper">
+                        <div class="carousel-track" id="carousel-track">
+                            <!-- Dynamic Screenshots -->
+                        </div>
+                    </div>
+                    <button class="carousel-btn next" id="carousel-next" aria-label="Next screenshot"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+            <div class="drawer-section drawer-download">
+                <h4 class="drawer-section-title" data-i18n="drawerStoreTitle">Google Play</h4>
+                <div class="store-buttons">
+                    <a href="https://play.google.com" target="_blank" rel="noopener noreferrer" class="store-btn playstore" id="btn-playstore">
+                        <i class="fa-brands fa-google-play"></i>
+                        <span>
+                            <span class="store-btn-sub">GET IT ON</span>
+                            <span class="store-btn-main" data-i18n="storeGooglePlay">Google Play</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <footer class="app-footer">
+        <div class="footer-container">
+            <p class="footer-copyright" data-i18n="footerCopyright">&copy; 2026 Chensinit Studio. All rights reserved.</p>
+            <p class="footer-note" data-i18n="footerNote">Designed and built with premium modern web aesthetics.</p>
+        </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="index.js"></script>
+</body>
+</html>
