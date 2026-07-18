@@ -73,12 +73,13 @@ const APP_DATA = {
 const MESSAGES = {
     ko: {
         meta: {
-            title: "Chensinit Studio | 게임과 앱 포트폴리오",
-            description: "주식회사 로그라이크, 누군가 다녀간 자리, 소영이네 분식, 마린 키우기, 철들었네까지 Chensinit 스튜디오의 대표작을 소개하는 공식 포트폴리오 사이트입니다.",
-            ogTitle: "Chensinit Studio",
-            ogDescription: "독창적인 게임과 실용적인 도구를 만드는 Chensinit 스튜디오의 쇼케이스입니다."
+            title: "꼬미랩스 | 게임과 앱 포트폴리오",
+            description: "주식회사 로그라이크, 누군가 다녀간 자리, 소영이네 분식, 마린 키우기, 철들었네까지 꼬미랩스의 대표작을 소개하는 공식 포트폴리오 사이트입니다.",
+            ogTitle: "꼬미랩스",
+            ogDescription: "독창적인 게임과 실용적인 도구를 만드는 꼬미랩스의 쇼케이스입니다."
         },
         ui: {
+            brandName: "꼬미랩스",
             navProjects: "Apps & Games",
             navAbout: "About",
             heroBadge: "Independent Developer",
@@ -95,7 +96,7 @@ const MESSAGES = {
             projectsTitle: "Showcase Projects",
             projectsSubtitle: "출시된 5개의 대표 앱과 게임들을 소개합니다. 카드를 클릭하여 자세한 정보와 스크린샷을 확인해보세요.",
             aboutTitle: "About Developer",
-            aboutText1: "안녕하세요! 모바일 게임 및 유틸리티 앱을 개발하는 1인 개발자 Chensinit입니다. 재미있고 참신한 아이디어를 빠르고 밀도 있게 구현하는 데 흥미를 가지고 있으며, 글로벌 유저들이 모두 즐길 수 있도록 다국어 지원 및 최적화에 힘쓰고 있습니다.",
+            aboutText1: "안녕하세요! 모바일 게임 및 유틸리티 앱을 개발하는 1인 개발자 꼬미랩스입니다. 재미있고 참신한 아이디어를 빠르고 밀도 있게 구현하는 데 흥미를 가지고 있으며, 글로벌 유저들이 모두 즐길 수 있도록 다국어 지원 및 최적화에 힘쓰고 있습니다.",
             aboutText2: "캐주얼 타이쿤, 퍼즐, 액션 RPG부터 실생활에 유용한 웰빙 가이드 앱까지, 장르와 플랫폼의 경계를 허물며 새로운 창작 도전을 멈추지 않고 있습니다.",
             contactGithub: "GitHub Profile",
             contactEmail: "Email Contact",
@@ -105,7 +106,7 @@ const MESSAGES = {
             storeGooglePlay: "Google Play",
             storeAvailable: "GET IT ON",
             storeUnavailable: "Under Review",
-            footerCopyright: "© 2026 Chensinit Studio. All rights reserved.",
+            footerCopyright: "© 2026 꼬미랩스. All rights reserved.",
             footerNote: "Designed and built with premium modern web aesthetics.",
             viewDetail: "자세히 보기",
             previousScreenshot: "이전 스크린샷",
@@ -188,12 +189,13 @@ const MESSAGES = {
     },
     en: {
         meta: {
-            title: "Chensinit Studio | Games and App Portfolio",
-            description: "The official portfolio site for Chensinit Studio, featuring Company Roguelike, Someone Was Here, Soyoung's Snack Bar, Raise a Marine, and In Season Korea.",
-            ogTitle: "Chensinit Studio",
-            ogDescription: "A showcase of original games and practical tools built by Chensinit Studio."
+            title: "Ggomi Labs | Games and App Portfolio",
+            description: "The official portfolio site for Ggomi Labs, featuring Company Roguelike, Someone Was Here, Soyoung's Snack Bar, Raise a Marine, and In Season Korea.",
+            ogTitle: "Ggomi Labs",
+            ogDescription: "A showcase of original games and practical tools built by Ggomi Labs."
         },
         ui: {
+            brandName: "Ggomi Labs",
             navProjects: "Apps & Games",
             navAbout: "About",
             heroBadge: "Independent Developer",
@@ -210,7 +212,7 @@ const MESSAGES = {
             projectsTitle: "Showcase Projects",
             projectsSubtitle: "Explore five featured apps and games. Click any card to open detailed information and screenshots.",
             aboutTitle: "About Developer",
-            aboutText1: "Hello, I'm Chensinit, a solo developer creating mobile games and utility apps. I enjoy turning distinctive ideas into polished products quickly, with strong focus on multilingual support and optimization for global players.",
+            aboutText1: "Hello, I'm Ggomi Labs, a solo developer creating mobile games and utility apps. I enjoy turning distinctive ideas into polished products quickly, with strong focus on multilingual support and optimization for global players.",
             aboutText2: "From casual tycoons, puzzles, and action RPGs to practical wellness guide apps, I keep exploring new creative territory across genres and platforms.",
             contactGithub: "GitHub Profile",
             contactEmail: "Email Contact",
@@ -220,7 +222,7 @@ const MESSAGES = {
             storeGooglePlay: "Google Play",
             storeAvailable: "GET IT ON",
             storeUnavailable: "Under Review",
-            footerCopyright: "© 2026 Chensinit Studio. All rights reserved.",
+            footerCopyright: "© 2026 Ggomi Labs. All rights reserved.",
             footerNote: "Designed and built with premium modern web aesthetics.",
             viewDetail: "View Details",
             previousScreenshot: "Previous screenshot",
