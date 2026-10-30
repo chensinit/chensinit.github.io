@@ -25,6 +25,8 @@
     --color-banana-rgb: 234, 179, 8;
     --color-idle-rpg-rgb: 239, 68, 68;
     --color-rewind-rgb: 14, 165, 233;
+    --color-elysia-rgb: 129, 140, 248;
+    --color-animalbook-rgb: 132, 204, 22;
     
     /* Gradients */
     --gradient-hero: linear-gradient(135deg, #a855f7 0%, #3b82f6 50%, #10b981 100%);
@@ -246,6 +248,8 @@ body {
 .tag-banana { background: rgba(234, 179, 8, 0.15); color: #facc15; }
 .tag-idle-rpg { background: rgba(239, 68, 68, 0.15); color: #f87171; }
 .tag-rewind { background: rgba(14, 165, 233, 0.15); color: #38bdf8; }
+.tag-elysia { background: rgba(129, 140, 248, 0.15); color: #a5b4fc; }
+.tag-animalbook { background: rgba(132, 204, 22, 0.15); color: #a3e635; }
 
 /* ==========================================================================
    Hero Section

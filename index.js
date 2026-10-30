@@ -1,4 +1,4 @@
-const APP_ORDER = ["bunsik", "cleaning", "company", "offgram", "lottery", "chul", "block", "seoulMarble", "banana", "idleRpg", "rewind", "warfare"];
+const APP_ORDER = ["bunsik", "cleaning", "company", "offgram", "elysia", "lottery", "chul", "animalbook", "block", "seoulMarble", "banana", "idleRpg", "rewind", "warfare"];
 const DEFAULT_LANG = "ko";
 const LANGUAGE_STORAGE_KEY = "chensinit-language";
 
@@ -160,6 +160,31 @@ const APP_DATA = {
             "app_info/rewind/screen_4.png"
         ],
         playstore: "https://play.google.com/store/apps/details?id=com.chensi.curios&hl=ko"
+    },
+    elysia: {
+        tagClass: "tag-elysia",
+        icon: "app_info/elysia/icon.jpg",
+        banner: "app_info/elysia/screen_0.jpg",
+        screenshots: [
+            "app_info/elysia/screen_0.jpg",
+            "app_info/elysia/screen_1.jpg",
+            "app_info/elysia/screen_2.jpg",
+            "app_info/elysia/screen_3.jpg"
+        ],
+        playstore: "https://play.google.com/store/apps/details?id=com.chensi.elysia&hl=ko"
+    },
+    animalbook: {
+        tagClass: "tag-animalbook",
+        icon: "app_info/animalbook/icon.jpg",
+        banner: "app_info/animalbook/screen_0.jpg",
+        screenshots: [
+            "app_info/animalbook/screen_0.jpg",
+            "app_info/animalbook/screen_1.jpg",
+            "app_info/animalbook/screen_2.jpg",
+            "app_info/animalbook/screen_3.jpg",
+            "app_info/animalbook/screen_4.jpg"
+        ],
+        playstore: "https://play.google.com/store/apps/details?id=com.chensi.animalbook&hl=ko"
     }
 };
 
@@ -167,7 +192,7 @@ const MESSAGES = {
     ko: {
         meta: {
             title: "꼬미랩스 | 게임과 앱 포트폴리오",
-            description: "게임과 생활 앱을 만드는 꼬미랩스의 Google Play 등록작 12개를 소개합니다.",
+            description: "게임과 생활 앱을 만드는 꼬미랩스의 Google Play 등록작 14개를 소개합니다.",
             ogTitle: "꼬미랩스",
             ogDescription: "독창적인 게임과 실용적인 도구를 만드는 꼬미랩스의 쇼케이스입니다."
         },
@@ -187,7 +212,7 @@ const MESSAGES = {
             statGlobalValue: "Global",
             statMultilanguage: "Multi-language Support",
             projectsTitle: "Showcase Projects",
-            projectsSubtitle: "Google Play에 등록된 게임과 앱 12개를 소개합니다. 카드를 눌러 상세 정보와 스크린샷을 확인해보세요.",
+            projectsSubtitle: "Google Play에 등록된 게임과 앱 14개를 소개합니다. 카드를 눌러 상세 정보와 스크린샷을 확인해보세요.",
             aboutTitle: "About Developer",
             aboutText1: "안녕하세요! 모바일 게임과 유틸리티 앱을 만드는 꼬미랩스입니다. 재미있고 참신한 아이디어를 완성도 있는 제품으로 구현하며, 글로벌 유저를 위한 다국어 지원과 최적화에 힘쓰고 있습니다.",
             aboutText2: "캐주얼 타이쿤, 퍼즐, 액션 RPG부터 실생활에 유용한 웰빙 가이드 앱까지, 장르와 플랫폼의 경계를 허물며 새로운 창작 도전을 멈추지 않고 있습니다.",
@@ -340,13 +365,35 @@ const MESSAGES = {
                 description: `잊힌 유물을 하나씩 복원하며 그 안에 담긴 이야기를 만나보세요.
 
 붓으로 먼지를 털고 녹을 제거한 뒤, 유물을 돌려보고 확대하며 세밀하게 복원하세요. 완성한 유물은 박물관에 전시되고, 복원할수록 전시실이 채워집니다.`
+            },
+            elysia: {
+                title: "앨리시아: 은퇴한 학살자 - 성장, 방치, RPG",
+                subtitle: "작은 사건이 왕국과 신계까지 번져가는 판타지 스토리 RPG",
+                category: "RPG",
+                summary: "작은 사건이 왕국과 신계까지 번져간다. 스토리와 라이브 홈을 즐기는 성장 RPG입니다.",
+                description: `은퇴 후 조용히 살아가던 한 소녀의 일상이 사소한 사건 하나로 뒤틀리기 시작합니다. 왕국과 충돌하고, 그녀를 이용하려는 세력과 맞서고, 마침내 신들까지 그녀의 앞을 가로막습니다.
+
+전투 밖에서는 상황과 분위기에 따라 달라지는 다양한 라이브 홈 연출을 감상하세요. 캐릭터를 성장시키고 장비를 뽑고 강화해 귀여운 몬스터들이 기다리는 전장을 돌파하세요.`
+            },
+            animalbook: {
+                title: "생생한 생물 대백과: 300종이 넘는 동물 공룡 그림책",
+                subtitle: "동물·공룡·물속 생물 345종을 만나는 어린이 대백과",
+                category: "교육",
+                summary: "생생한 이미지와 쉬운 설명으로 동물, 공룡, 물속 생물 345종의 세계를 탐험해보세요.",
+                description: `어린이들이 다양한 생물의 세계를 쉽고 재미있게 탐험할 수 있는 디지털 백과사전입니다.
+
+• 동물 대백과 120종: 8개 카테고리로 서식지와 먹이, 생활 습성 알아보기
+• 공룡과 고대 생물 대백과 90종: 5개 시대별 카테고리로 공룡과 화석 이야기 배우기
+• 신비한 물속 생물 대백과 135종: 9개 카테고리로 바다와 강, 호수의 생물 만나기
+
+화면 가득 펼쳐지는 이미지와 쉬운 설명으로, 책을 넘기듯 자신만의 속도로 읽을 수 있습니다.`
             }
         }
     },
     en: {
         meta: {
             title: "Ggomi Labs | Games and App Portfolio",
-            description: "Explore all 12 Google Play apps and games by Ggomi Labs.",
+            description: "Explore all 14 Google Play apps and games by Ggomi Labs.",
             ogTitle: "Ggomi Labs",
             ogDescription: "A showcase of original games and practical tools built by Ggomi Labs."
         },
@@ -366,7 +413,7 @@ const MESSAGES = {
             statGlobalValue: "Global",
             statMultilanguage: "Multi-language Support",
             projectsTitle: "Showcase Projects",
-            projectsSubtitle: "Explore 12 games and apps on Google Play. Select a card for details and screenshots.",
+            projectsSubtitle: "Explore 14 games and apps on Google Play. Select a card for details and screenshots.",
             aboutTitle: "About Developer",
             aboutText1: "Hello, we're Ggomi Labs. We create mobile games and utility apps, turning distinctive ideas into polished products with multilingual support and optimization for players around the world.",
             aboutText2: "From casual tycoons, puzzles, and action RPGs to practical wellness guide apps, I keep exploring new creative territory across genres and platforms.",
@@ -519,6 +566,28 @@ Earn more rewards in dungeons and meet five warriors through their stories. The 
                 description: `Bring forgotten artifacts back to life and uncover the stories they hold.
 
 Brush away dust and remove rust, then rotate and zoom in to restore every detail. Display completed artifacts in your museum and fill its halls over time.`
+            },
+            elysia: {
+                title: "Elysia: The Retired Slayer",
+                subtitle: "A fantasy story RPG where a small incident reaches kingdoms and gods",
+                category: "RPG",
+                summary: "A small incident spirals into a clash with kingdoms and gods in this story-driven RPG.",
+                description: `A young woman who left her violent past behind is living a quiet life, until one small incident turns her peaceful days upside down. She clashes with a kingdom, faces those who would use her, and eventually finds even the gods standing in her way.
+
+Outside of battle, enjoy animated Live Home scenes that change with the situation and atmosphere. Develop your character, draw and enhance equipment, and fight through stages filled with charming monsters.`
+            },
+            animalbook: {
+                title: "Living World Encyclopedia",
+                subtitle: "Explore 345 animals, dinosaurs, and aquatic creatures in a visual encyclopedia",
+                category: "Education",
+                summary: "Discover 345 species through large, vivid images and child-friendly explanations.",
+                description: `A digital encyclopedia that helps children discover the fascinating world of living creatures.
+
+• Animal Encyclopedia, 120 species: explore 8 categories on habitats, diets, and behavior
+• Dinosaur & Prehistoric Life Encyclopedia, 90 species: explore 5 time-period categories and learn from fossils
+• Underwater Life Encyclopedia, 135 species: explore 9 categories of creatures from oceans, rivers, and lakes
+
+Large images and clear descriptions let young explorers browse at their own pace, just like turning the pages of a book.`
             }
         }
     }
